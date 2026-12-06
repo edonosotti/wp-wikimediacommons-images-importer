@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Wikimedia Commons Images Importer 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 19:36+0100\n"
+"PO-Revision-Date: 2026-12-05 19:36+0100\n"
+"Last-Translator: Translation contributors\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin.
+msgid "Wikimedia Commons Images Importer"
+msgstr "Importador de imágenes de Wikimedia Commons"
+
+#. Description of the plugin.
+msgid "Search and insert Wikimedia Commons images directly from the WordPress media modal with proper attribution."
+msgstr "Busca e inserta imágenes de Wikimedia Commons directamente desde la ventana de medios de WordPress con la atribución correspondiente."
+
+msgid "Wikimedia Commons"
+msgstr "Wikimedia Commons"
+
+msgid "Search Wikimedia Commons images..."
+msgstr "Buscar imágenes en Wikimedia Commons..."
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Set Featured Image"
+msgstr "Establecer imagen destacada"
+
+msgid "No images found for this query."
+msgstr "No se encontraron imágenes para esta búsqueda."
+
+msgid "Unable to load images right now. Please try again."
+msgstr "No se pueden cargar las imágenes en este momento. Inténtalo de nuevo."
+
+msgid "Please save the post before setting a featured image."
+msgstr "Guarda la entrada antes de establecer una imagen destacada."
+
+msgid "Downloading image and setting featured image..."
+msgstr "Descargando la imagen y estableciéndola como imagen destacada..."
+
+msgid "Featured image set successfully."
+msgstr "La imagen destacada se ha establecido correctamente."
+
+msgid "Loading..."
+msgstr "Cargando..."
+
+msgid "Unknown"
+msgstr "Desconocido"
+
+msgid "Unable to set the featured image."
+msgstr "No se puede establecer la imagen destacada."
+
+#. translators: 1: author name, 2: source link.
+msgid "Image author: %1$s. Source: %2$s"
+msgstr "Autor de la imagen: %1$s. Fuente: %2$s"
+
+msgid "Invalid post ID."
+msgstr "El ID de la entrada no es válido."
+
+msgid "Invalid image URL."
+msgstr "La URL de la imagen no es válida."
+
+msgid "Image author: %s. Source:"
+msgstr "Autor de la imagen: %s. Fuente:"
+
+msgid "Failed to download the image from Wikimedia Commons."
+msgstr "No se pudo descargar la imagen de Wikimedia Commons."
+
+msgid "Imported from Wikimedia Commons"
+msgstr "Importada de Wikimedia Commons"
+
+msgid "Failed to import the image into the media library."
+msgstr "No se pudo importar la imagen a la biblioteca de medios."
+
+#. translators: 1: author name, 2: source URL
+msgid "Photo by %1$s on Wikimedia Commons: %2$s"
+msgstr "Foto de %1$s en Wikimedia Commons: %2$s"
+
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+msgid "Configure how Wikimedia images are inserted into content."
+msgstr "Configura cómo se insertan las imágenes de Wikimedia en el contenido."
+
+msgid "Default image size"
+msgstr "Tamaño de imagen predeterminado"
+
+msgid "Include metadata in caption"
+msgstr "Incluir metadatos en el pie de foto"
+
+msgid "Append attribution link to post"
+msgstr "Añadir el enlace de atribución a la entrada"
+
+msgid "Append attribution information to ACF fields"
+msgstr "Añadir la información de atribución a los campos de ACF"
+
+msgid "Append attribution link to ACF field"
+msgstr "Añadir el enlace de atribución al campo de ACF"
+
+msgid "Append author name to ACF field"
+msgstr "Añadir el nombre del autor al campo de ACF"
+
+msgid "Append source URL to ACF field"
+msgstr "Añadir la URL de origen al campo de ACF"
+
+msgid "Wikimedia Images"
+msgstr "Imágenes de Wikimedia"
+
+msgid "WikiMedia Commons Images Importer"
+msgstr "Importador de imágenes de Wikimedia Commons"
+
+msgid "Advanced Custom Fields (ACF) integration is enabled."
+msgstr "La integración con Advanced Custom Fields (ACF) está activada."
+
+msgid "Advanced Custom Fields (ACF) integration is not enabled. Install and activate the plugin to enable it."
+msgstr "La integración con Advanced Custom Fields (ACF) no está activada. Instala y activa el plugin para habilitarla."
+
+msgid "Add creator name and source link under inserted images"
+msgstr "Añadir el nombre del autor y el enlace de origen debajo de las imágenes insertadas"
+
+msgid "Add creator name and source link under inserted posts"
+msgstr "Añadir el nombre del autor y el enlace de origen en las entradas insertadas"
+
+msgid "Add attribution information to Advanced Custom Fields (ACF)"
+msgstr "Añadir la información de atribución a los campos de Advanced Custom Fields (ACF)"
+
+msgid "Custom field name"
+msgstr "Nombre del campo personalizado"

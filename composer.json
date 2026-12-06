@@ -1,0 +1,26 @@
+{
+    "name": "edonosotti/wp-wikimediacommons-images-importer",
+    "description": "Wikimedia Commons Images Importer for WordPress",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": "^8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "wp-coding-standards/wpcs": "^3.2",
+        "daux/daux.io": "^0.22.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "WMCImages\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --configuration phpunit.xml"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "title": "WikiMedia Commons Images Importer Plugin for WordPress",
+    "tagline": "Integrates Wikimedia Commons images with the WordPress media library",
+    "html": { "theme": "daux-blue" }
+}
